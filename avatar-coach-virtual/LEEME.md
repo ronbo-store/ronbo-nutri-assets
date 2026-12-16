@@ -14,6 +14,12 @@ el repositorio»).
 - `avatar-principal.png` — El arte original aprobado: la mascota cómica (sonrisa
   enorme, ojos abiertos) con el logo de RONBO FIT en la gorra. De este archivo
   salió, reducido a WebP 512×512, el avatar que hoy se ve en la app.
+- `avatar-principal-transparente.png` — **Recorte maestro con fondo
+  transparente** del avatar principal (1600×1600 RGBA), producido por el
+  paquete 764 (2026-12-16) separando el fondo turquesa horneado del original
+  sin redibujar la mascota: es EL activo a reutilizar cuando Ronbo vaya sobre
+  otro fondo. Su versión web (`web/ronbo-entrada.webp`, 760 px) es la que usa
+  la pantalla de entrada de la app.
 
 **Expresiones** (la misma mascota, para cuando el coach reaccione según el momento)
 
