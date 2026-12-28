@@ -34,6 +34,17 @@ el repositorio»).
 - `expresion-cansado.png` — Cansancio: bostezando, párpados caídos.
 - `expresion-miedo.png` — Miedo simpático: manos en las mejillas, ojos enormes.
 - `expresion-expectante.png` — Expectante: manos juntas, mirada de ilusión.
+- `expresion-escuchando.png` — Escuchando: mano sobre el audífono, escucha
+  atenta (Fase 6 de RONBO GO, 2026-12-27; su versión web es
+  `web/escuchando.webp`).
+- `expresion-consultando.png` — Consultando recursos: mirada baja sobre un
+  libro abierto de páginas en blanco (Fase 6; versión web
+  `web/consultando.webp`).
+- `expresion-aclaracion.png` — Pidiendo aclaración: una ceja levantada, boca
+  entreabierta y palma hacia arriba en gesto de pregunta (Fase 6; versión
+  web `web/aclaracion.webp`).
+- `expresion-sin-conexion.png` — Sin conexión: palma al frente en gesto
+  sereno de «un momento» (Fase 6; versión web `web/sin-conexion.webp`).
 
 **Versiones**
 
